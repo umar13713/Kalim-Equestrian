@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Media Gallery</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .media-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .media-card img,
+        .media-card video {
+            width: 100%;
+            /* height: 250px; */
+            object-fit: cover;
+            display: block;
+            max-height: 550px;
+        }
+
+        .media-title {
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 900px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="gallery">
+
+        <!-- Image 1 -->
+        <div class="media-card">
+            <img src="assets/img/coat-2.jpeg" alt="Image 1">
+            <div class="media-title">Coat</div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="media-card">
+            <img src="assets/img/coat.jpeg" alt="Image 2">
+            <div class="media-title">Coat</div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="media-card">
+            <img src="assets/img/6.jpeg" alt="Image 3">
+            <div class="media-title">Shirt</div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="media-card">
+            <img src="assets/img/7.jpeg" alt="Image 4">
+            <div class="media-title">Shirt</div>
+        </div>
+
+        <!-- Image 5 -->
+        <div class="media-card">
+            <img src="assets/img/8.jpeg" alt="Image 4">
+            <div class="media-title">Vest</div>
+        </div>
+
+        <!-- Image 6 -->
+        <div class="media-card">
+            <img src="assets/img/4.jpeg" alt="Image 4">
+            <div class="media-title">Horse Pad</div>
+        </div>
+        
+        <!-- Image 7 -->
+        <div class="media-card">
+            <img src="assets/img/5.png" alt="Image 4">
+            <div class="media-title"></div>
+        </div>
+
+        <!-- Video 1 -->
+        <div class="media-card">
+            <video controls>
+                <source src="assets/img/1v.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <!-- <div class="media-title">Video 1</div> -->
+        </div>
+
+        <!-- Video 2 -->
+        <div class="media-card">
+            <video controls>
+                <source src="assets/img/2v.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <!-- <div class="media-title">Video 2</div> -->
+        </div>
+
+        <!-- Video 3 -->
+        <div class="media-card">
+            <video controls>
+                <source src="assets/img/3v.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <!-- <div class="media-title">Video 3</div> -->
+        </div>
+    </div>
+</body>
+</html>
